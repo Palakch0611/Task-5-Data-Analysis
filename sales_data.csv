@@ -1,0 +1,16 @@
+Order_ID,Product,Category,Quantity,Price
+1001,Laptop,Electronics,2,55000
+1002,Mouse,Electronics,5,800
+1003,Keyboard,Electronics,4,1200
+1004,Chair,Furniture,3,4500
+1005,Table,Furniture,2,7000
+1006,Notebook,Stationery,10,80
+1007,Pen,Stationery,20,20
+1008,Monitor,Electronics,2,15000
+1009,Sofa,Furniture,1,25000
+1010,Printer,Electronics,2,9000
+1011,Book,Stationery,15,200
+1012,Lamp,Furniture,4,1800
+1013,Headphones,Electronics,3,2500
+1014,Desk,Furniture,2,8500
+1015,Marker,Stationery,12,50
